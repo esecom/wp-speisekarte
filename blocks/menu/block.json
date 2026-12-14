@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "esecom-speisekarte/menu",
+	"version": "1.0.0",
+	"title": "Menu",
+	"category": "widgets",
+	"icon": "food",
+	"description": "Shows the restaurant menu with category navigation and PDF link.",
+	"keywords": [ "menu", "restaurant", "dishes", "speisekarte", "pdf" ],
+	"textdomain": "esecom-speisekarte",
+	"attributes": {
+		"navigation": {
+			"type": "boolean",
+			"default": true
+		},
+		"pdf": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "esk-speisekarte"
+}

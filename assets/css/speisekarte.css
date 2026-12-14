@@ -1,0 +1,31 @@
+/* ES Speisekarte – Website. Farben/Schriften über CSS-Variablen vom Theme anpassbar. */
+.esk {
+	--esk-accent: #7d1d2c;
+	--esk-text: #231d1a;
+	--esk-muted: #6e655e;
+	--esk-line: rgba(0, 0, 0, .1);
+	--esk-title-font: inherit;
+	--esk-bg: transparent;
+	color: var(--esk-text);
+}
+.esk-nav { position: sticky; top: var(--esk-sticky-top, 0); z-index: 5; background: var(--esk-nav-bg, #fff); margin: 0 0 2rem; padding: .5rem 0; border-bottom: 1px solid var(--esk-line); }
+.esk-nav ul { display: flex; gap: .5rem; overflow-x: auto; margin: 0; padding: 0 0 .25rem; list-style: none; scrollbar-width: thin; }
+.esk-nav a { display: inline-block; white-space: nowrap; padding: .45rem .9rem; border: 1px solid var(--esk-line); border-radius: 999px; color: var(--esk-text); text-decoration: none; font-size: .95rem; }
+.esk-nav a:hover, .esk-nav a:focus-visible { border-color: var(--esk-accent); color: var(--esk-accent); }
+.esk-kat { scroll-margin-top: calc(var(--esk-sticky-top, 0px) + 4rem); margin: 0 0 3rem; }
+.esk-kat-kopf { text-align: center; margin-bottom: 1.25rem; }
+.esk-kat-titel { font-family: var(--esk-title-font); color: var(--esk-accent); margin: 0; line-height: 1.1; }
+.esk-kat-unter { margin: .25rem 0 0; text-transform: uppercase; letter-spacing: .2em; font-size: .8rem; color: var(--esk-muted); }
+.esk-liste { list-style: none; margin: 0; padding: 0; }
+.esk-gericht { display: flex; gap: .75rem; align-items: baseline; padding: .6rem 0; border-bottom: 1px dotted var(--esk-line); margin: 0; }
+.esk-nr { flex: 0 0 2rem; color: var(--esk-accent); font-size: .9rem; font-variant-numeric: lining-nums tabular-nums; }
+.esk-text { flex: 1; display: flex; flex-direction: column; }
+.esk-name { font-weight: 600; }
+.esk-kz { font-size: .65em; color: var(--esk-muted); font-weight: 400; }
+.esk-besch { font-style: italic; color: var(--esk-muted); font-size: .95em; }
+.esk-preis { white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
+.esk-hinweis { text-align: center; font-style: italic; color: var(--esk-muted); margin: 1rem 0 0; }
+.esk-fuss { text-align: center; color: var(--esk-muted); }
+.esk-legende { font-size: .85rem; text-align: left; }
+.esk-pdf { display: inline-block; margin-top: 1rem; padding: .75rem 1.5rem; border-radius: 999px; background: var(--esk-accent); color: #fff; text-decoration: none; font-weight: 600; }
+.esk-pdf:hover, .esk-pdf:focus-visible { filter: brightness(1.12); color: #fff; }

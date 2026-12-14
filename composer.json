@@ -1,0 +1,58 @@
+{
+	"name": "esecom/esecom-speisekarte",
+	"description": "ESeCom Speisekarte – restaurant menu for WordPress with automatic print PDF",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": ">=8.1",
+		"mpdf/mpdf": "^8.2"
+	},
+	"require-dev": {
+		"brianhenryie/strauss": "^0.22",
+		"wp-coding-standards/wpcs": "^3.1",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+	},
+	"extra": {
+		"strauss": {
+			"target_directory": "vendor-prefixed",
+			"namespace_prefix": "ESEcom\\Speisekarte\\Vendor\\",
+			"classmap_prefix": "ESEcom_Speisekarte_",
+			"constant_prefix": "ESECOM_SPEISEKARTE_",
+			"packages": [
+				"mpdf/mpdf"
+			],
+			"delete_vendor_packages": false,
+			"include_modified_date": false,
+			"include_author": false
+		}
+	},
+	"config": {
+		"optimize-autoloader": true,
+		"platform": {
+			"php": "8.1"
+		},
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"prefix": [
+			"strauss",
+			"@mpdf-assets"
+		],
+		"post-install-cmd": [
+			"@prefix"
+		],
+		"post-update-cmd": [
+			"@prefix"
+		],
+		"lint": "phpcs",
+		"lint:fix": "phpcbf",
+		"mpdf-assets": [
+			"rm -rf vendor-prefixed/mpdf/mpdf/data vendor-prefixed/mpdf/mpdf/ttfonts",
+			"cp -r vendor/mpdf/mpdf/data vendor-prefixed/mpdf/mpdf/data",
+			"mkdir -p vendor-prefixed/mpdf/mpdf/ttfonts",
+			"cp vendor/mpdf/mpdf/ttfonts/DejaVuSans.ttf vendor/mpdf/mpdf/ttfonts/DejaVuSans-Bold.ttf vendor/mpdf/mpdf/ttfonts/DejaVuSerif.ttf vendor-prefixed/mpdf/mpdf/ttfonts/"
+		]
+	}
+}

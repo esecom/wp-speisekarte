@@ -1,0 +1,802 @@
+# Copyright (C) 2026 ES eCommerce
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: [ESeCom] Speisekarte 1.0.0\n"
+"Report-Msgid-Bugs-To: support@esecom.de\n"
+"Last-Translator: ES eCommerce <support@esecom.de>\n"
+"Language-Team: German\n"
+"Language: de_DE_formal\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T17:19:59+01:00\n"
+"PO-Revision-Date: 2026-12-14 18:00+0100\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: esecom-speisekarte\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: esecom-speisekarte.php
+msgid "[ESeCom] Speisekarte"
+msgstr "[ESeCom] Speisekarte"
+
+#. Plugin URI of the plugin
+#: esecom-speisekarte.php
+msgid "https://github.com/esecom/wp-speisekarte"
+msgstr "https://github.com/esecom/wp-speisekarte"
+
+#. Description of the plugin
+#: esecom-speisekarte.php
+msgid "Restaurant menu for WordPress: edit dishes on your phone, show the menu on your website and get a print-ready PDF (any final size, with bleed and crop marks) automatically."
+msgstr "Speisekarte für WordPress: Gerichte am Handy pflegen, die Karte auf der Website zeigen und automatisch ein druckfertiges PDF erhalten (Endformat frei wählbar, mit Beschnitt und Schnittmarken)."
+
+#. Author of the plugin
+#: esecom-speisekarte.php
+msgid "ES eCommerce"
+msgstr "ES eCommerce"
+
+#. Author URI of the plugin
+#: esecom-speisekarte.php
+msgid "https://es-ecommerce.de"
+msgstr "https://es-ecommerce.de"
+
+#: admin/class-admin.php:41
+#: admin/class-admin.php:42
+#: admin/class-admin.php:82
+#: includes/class-settings.php:48
+#: assets/js/editor.js:189
+msgid "Menu"
+msgstr "Speisekarte"
+
+#: admin/class-admin.php:52
+msgid "Edit menu"
+msgstr "Speisekarte bearbeiten"
+
+#: admin/class-admin.php:53
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: admin/class-admin.php:61
+#: admin/class-admin.php:398
+msgid "Menu – Settings"
+msgstr "Speisekarte – Einstellungen"
+
+#: admin/class-admin.php:62
+#: admin/class-admin.php:127
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: admin/class-admin.php:172
+msgid "You are not allowed to edit the menu."
+msgstr "Sie dürfen die Speisekarte nicht bearbeiten."
+
+#: admin/class-admin.php:176
+msgid "Loading menu …"
+msgstr "Speisekarte wird geladen …"
+
+#: admin/class-admin.php:177
+msgid "The editor needs JavaScript."
+msgstr "Für den Editor wird JavaScript benötigt."
+
+#: admin/class-admin.php:195
+msgid "General"
+msgstr "Allgemein"
+
+#: admin/class-admin.php:196
+msgid "Prices"
+msgstr "Preise"
+
+#: admin/class-admin.php:197
+msgid "Print format"
+msgstr "Druckformat"
+
+#: admin/class-admin.php:198
+msgid "Texts in the PDF"
+msgstr "Texte im PDF"
+
+#: admin/class-admin.php:206
+msgid "Restaurant name"
+msgstr "Name des Restaurants"
+
+#: admin/class-admin.php:207
+msgid "Accent colour"
+msgstr "Akzentfarbe"
+
+#: admin/class-admin.php:208
+msgid "Logo for the cover"
+msgstr "Logo fürs Deckblatt"
+
+#: admin/class-admin.php:209
+msgid "Currency symbol"
+msgstr "Währungszeichen"
+
+#: admin/class-admin.php:210
+msgid "Currency position"
+msgstr "Stellung des Währungszeichens"
+
+#: admin/class-admin.php:211
+msgid "Decimal separator"
+msgstr "Dezimaltrennzeichen"
+
+#: admin/class-admin.php:212
+msgid "Final width (mm)"
+msgstr "Endformat Breite (mm)"
+
+#: admin/class-admin.php:213
+msgid "Final height (mm)"
+msgstr "Endformat Höhe (mm)"
+
+#: admin/class-admin.php:214
+msgid "Bleed (mm)"
+msgstr "Beschnittzugabe (mm)"
+
+#: admin/class-admin.php:215
+msgid "Print sheet with crop marks"
+msgstr "Druckbogen mit Schnittmarken"
+
+#: admin/class-admin.php:216
+msgid "Columns"
+msgstr "Spalten"
+
+#: admin/class-admin.php:217
+msgid "Text block width (mm)"
+msgstr "Satzbreite (mm)"
+
+#: admin/class-admin.php:218
+msgid "Dotted line to the price"
+msgstr "Punktlinie zum Preis"
+
+#: admin/class-admin.php:219
+msgid "Font size"
+msgstr "Schriftgröße"
+
+#: admin/class-admin.php:220
+msgid "Pages for the dishes"
+msgstr "Seiten für die Gerichte"
+
+#: admin/class-admin.php:221
+msgid "Page numbers"
+msgstr "Seitenzahlen"
+
+#: admin/class-admin.php:222
+msgid "Cover page"
+msgstr "Deckblatt"
+
+#: admin/class-admin.php:223
+msgid "Title on the cover"
+msgstr "Titel auf dem Deckblatt"
+
+#: admin/class-admin.php:224
+msgid "Line at the bottom of the cover"
+msgstr "Zeile unten auf dem Deckblatt"
+
+#: admin/class-admin.php:225
+msgid "Closing line"
+msgstr "Schlusszeile"
+
+#: admin/class-admin.php:226
+msgid "Legend (additives/allergens)"
+msgstr "Kennzeichnung (Zusatzstoffe/Allergene)"
+
+#: admin/class-admin.php:258
+msgid "show"
+msgstr "anzeigen"
+
+#: admin/class-admin.php:271
+msgid "Appears at the end of the menu. In a dish, enter the codes in the field \"Labels\", e.g. \"1,3,A\"."
+msgstr "Erscheint am Ende der Karte. Im Gericht stehen im Feld „Kennzeichnung“ dann die Kürzel, z. B. „1,3,A“."
+
+#: admin/class-admin.php:276
+msgid "Shown next to the prices on the website, e.g. €, $, £ or CHF. Leave empty for no symbol."
+msgstr "Steht auf der Website neben den Preisen, z. B. €, $, £ oder CHF. Leer = ohne Zeichen."
+
+#: admin/class-admin.php:284
+msgid "After the price (12,90 €)"
+msgstr "Hinter dem Preis (12,90 €)"
+
+#: admin/class-admin.php:285
+msgid "Before the price ($12.90)"
+msgstr "Vor dem Preis ($12.90)"
+
+#: admin/class-admin.php:296
+msgid "Comma (12,90)"
+msgstr "Komma (12,90)"
+
+#: admin/class-admin.php:297
+msgid "Point (12.90)"
+msgstr "Punkt (12.90)"
+
+#: admin/class-admin.php:301
+msgid "Prices are written this way when you save the menu."
+msgstr "So werden die Preise beim Speichern der Speisekarte geschrieben."
+
+#: admin/class-admin.php:305
+msgid "No print sheet (final format only)"
+msgstr "Kein Druckbogen (nur Endformat)"
+
+#: admin/class-admin.php:310
+msgid "The final format is placed in the middle of this sheet with bleed and crop marks. Print at actual size (100 %), then cut at the marks."
+msgstr "Das Endformat wird mit Beschnitt und Schnittmarken mittig auf diesen Bogen gestellt. In Originalgröße (100 %) drucken, dann an den Marken schneiden."
+
+#: admin/class-admin.php:315
+msgid "Width of the text block, centred. Empty or 0 = full width. With one column, a narrower block is easier to read (e.g. 130 mm on a 190 mm wide page)."
+msgstr "Breite des Textblocks, mittig gestellt. Leer oder 0 = volle Breite. Bei einer Spalte liest sich ein schmalerer Block angenehmer (z. B. 130 mm bei 190 mm Breite)."
+
+#: admin/class-admin.php:335
+msgid "Automatic fit (recommended)"
+msgstr "Automatisch passend (empfohlen)"
+
+#: admin/class-admin.php:336
+msgid "Small (more fits on a page)"
+msgstr "Klein (passt mehr auf eine Seite)"
+
+#: admin/class-admin.php:337
+msgid "Normal"
+msgstr "Normal"
+
+#: admin/class-admin.php:338
+msgid "Large (easier to read)"
+msgstr "Groß (besser lesbar)"
+
+#: admin/class-admin.php:346
+msgid "Without the cover. With \"Automatic fit\", the largest font size is used at which all dishes fit on this number of pages. 0 = any number of pages."
+msgstr "Ohne Deckblatt. Bei „Automatisch passend“ wird die größte Schrift gewählt, mit der alle Gerichte auf diese Seitenzahl passen. 0 = beliebig viele Seiten."
+
+#: admin/class-admin.php:360
+msgid "Choose logo"
+msgstr "Logo wählen"
+
+#: admin/class-admin.php:361
+msgid "Remove"
+msgstr "Entfernen"
+
+#: admin/class-admin.php:363
+msgid "A light version (white on transparent) for the coloured cover. Empty = the restaurant name as lettering."
+msgstr "Helle Fassung (weiß auf transparent) für das farbige Deckblatt. Leer = Name des Restaurants als Schriftzug."
+
+#: admin/class-admin.php:392
+msgid "You are not allowed to change these settings."
+msgstr "Sie dürfen diese Einstellungen nicht ändern."
+
+#. translators: 1: number of pages, 2: format, 3: date and time
+#: admin/class-admin.php:404
+#, php-format
+msgid "Current PDF: %1$d pages, %2$s, created on %3$s."
+msgstr "Aktuelles PDF: %1$d Seiten, %2$s, erstellt am %3$s."
+
+#: admin/class-admin.php:409
+msgid "View"
+msgstr "Ansehen"
+
+#: admin/class-admin.php:411
+#: assets/js/editor.js:256
+msgid "Print version"
+msgstr "Druckvorlage"
+
+#: admin/class-admin.php:416
+msgid "The PDFs are created again when you save these settings and whenever the menu is changed."
+msgstr "Beim Speichern dieser Einstellungen und bei jeder Änderung der Speisekarte werden die PDFs neu erzeugt."
+
+#: includes/class-pdf.php:88
+msgid "The PDF library is missing. Please reinstall the plugin."
+msgstr "Die PDF-Bibliothek fehlt. Bitte installieren Sie das Plugin neu."
+
+#. translators: %d: number of pages
+#: includes/class-pdf.php:156
+#, php-format
+msgid "The dishes do not fit on %d pages, even in the smallest font size. Please hide or shorten dishes, or increase the number of pages in the settings."
+msgstr "Die Gerichte passen auch in kleinster Schrift nicht auf %d Seiten. Bitte Gerichte ausblenden oder kürzen oder die Seitenzahl in den Einstellungen erhöhen."
+
+#: includes/class-pdf.php:587
+msgid "continued"
+msgstr "Fortsetzung"
+
+#. translators: 1: width in mm, 2: height in mm
+#: includes/class-pdf.php:668
+#, php-format
+msgid "cut at the crop marks to %1$d × %2$d mm"
+msgstr "an den Schnittmarken auf %1$d × %2$d mm schneiden"
+
+#. translators: %d: width in mm
+#: includes/class-pdf.php:671
+#, php-format
+msgid "cut only left and right at the crop marks to a width of %d mm"
+msgstr "nur links und rechts an den Schnittmarken auf %d mm Breite schneiden"
+
+#. translators: %d: height in mm
+#: includes/class-pdf.php:674
+#, php-format
+msgid "cut only top and bottom at the crop marks to a height of %d mm"
+msgstr "nur oben und unten an den Schnittmarken auf %d mm Höhe schneiden"
+
+#: includes/class-pdf.php:676
+msgid "no cutting needed"
+msgstr "kein Zuschnitt nötig"
+
+#. translators: 1: print sheet, e.g. "A3 (297 × 420 mm)", 2: cutting instruction
+#: includes/class-pdf.php:680
+#, php-format
+msgid "Print on %1$s at actual size (100 %%, not \"fit to page\"), then %2$s."
+msgstr "Auf %1$s in Originalgröße drucken (100 %%, nicht „an Seite anpassen“), dann %2$s."
+
+#: includes/class-pdf.php:710
+msgid "print version"
+msgstr "Druckvorlage"
+
+#. translators: 1: menu title, 2: page, 3: number of pages, 4: width in mm, 5: height in mm, 6: print instruction, 7: date and time
+#: includes/class-pdf.php:769
+#, php-format
+msgid "%1$s – page %2$d/%3$d · final size %4$d × %5$d mm · %6$s · %7$s"
+msgstr "%1$s – Seite %2$d/%3$d · Endformat %4$d × %5$d mm · %6$s · %7$s"
+
+#. translators: %s: directory
+#: includes/class-pdf.php:823
+#, php-format
+msgid "The directory for the PDF is not writable: %s"
+msgstr "Das Verzeichnis für das PDF ist nicht beschreibbar: %s"
+
+#: includes/class-rest.php:104
+msgid "Invalid data."
+msgstr "Ungültige Daten."
+
+#. translators: 1: user name, 2: date and time
+#: includes/class-rest.php:120
+#, php-format
+msgid "The menu has been changed by %1$s in the meantime (%2$s)."
+msgstr "Die Speisekarte wurde inzwischen von %1$s geändert (%2$s)."
+
+#: includes/class-rest.php:159
+msgid "Revision not found."
+msgstr "Fassung nicht gefunden."
+
+#: includes/class-roles.php:36
+msgid "Menu editor"
+msgstr "Speisekarte pflegen"
+
+#: includes/class-settings.php:62
+msgid "All prices include service and VAT."
+msgstr "Alle Preise inklusive Bedienung und gesetzlicher MwSt."
+
+#: public/class-frontend.php:89
+msgid "The menu is being updated at the moment."
+msgstr "Die Speisekarte wird gerade aktualisiert."
+
+#: public/class-frontend.php:96
+msgid "Menu categories"
+msgstr "Kategorien der Speisekarte"
+
+#: public/class-frontend.php:163
+msgid "Menu as PDF"
+msgstr "Speisekarte als PDF"
+
+#. translators: %s: error message
+#: assets/js/editor.js:107
+#, js-format
+msgid "The menu could not be loaded: %s"
+msgstr "Die Speisekarte konnte nicht geladen werden: %s"
+
+#. translators: %s: error message
+#: assets/js/editor.js:133
+#, js-format
+msgid "Saved – PDF error: %s"
+msgstr "Gespeichert – PDF-Fehler: %s"
+
+#: assets/js/editor.js:134
+msgid "Saved, the PDF is up to date."
+msgstr "Gespeichert, das PDF ist aktuell."
+
+#: assets/js/editor.js:142
+msgid "Save your version anyway? The other change goes to the history and can be restored."
+msgstr "Ihre Fassung trotzdem speichern? Die andere Änderung landet im Verlauf und kann wiederhergestellt werden."
+
+#: assets/js/editor.js:143
+msgid "Save my version"
+msgstr "Meine Fassung speichern"
+
+#. translators: %s: error message
+#: assets/js/editor.js:150
+#, js-format
+msgid "Not saved: %s"
+msgstr "Nicht gespeichert: %s"
+
+#: assets/js/editor.js:179
+msgid "Saving, creating PDF …"
+msgstr "Speichert, PDF wird erstellt …"
+
+#: assets/js/editor.js:181
+msgid "Unsaved changes"
+msgstr "Ungespeicherte Änderungen"
+
+#: assets/js/editor.js:183
+msgid "Saved"
+msgstr "Gespeichert"
+
+#: assets/js/editor.js:194
+msgid "Save"
+msgstr "Speichern"
+
+#: assets/js/editor.js:218
+#: assets/js/editor.js:631
+msgid "New category"
+msgstr "Neue Kategorie"
+
+#. translators: %s: error message
+#: assets/js/editor.js:230
+#, js-format
+msgid "The PDF could not be created: %s"
+msgstr "Das PDF konnte nicht erstellt werden: %s"
+
+#. translators: %d: number of pages
+#: assets/js/editor.js:244
+#, js-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] "%d Seite"
+msgstr[1] "%d Seiten"
+
+#. translators: %s: font size
+#: assets/js/editor.js:246
+#, js-format
+msgid "font %s pt"
+msgstr "Schrift %s pt"
+
+#: assets/js/editor.js:255
+msgid "View PDF"
+msgstr "PDF ansehen"
+
+#. translators: %s: print instruction
+#: assets/js/editor.js:260
+#, js-format
+msgid "Print version: %s"
+msgstr "Druckvorlage: %s"
+
+#: assets/js/editor.js:265
+msgid "The PDF is created again automatically when you save."
+msgstr "Das PDF wird beim Speichern automatisch neu erstellt."
+
+#: assets/js/editor.js:274
+msgid "Search dish (name or number) …"
+msgstr "Gericht suchen (Name oder Nummer) …"
+
+#: assets/js/editor.js:276
+msgid "Search dish"
+msgstr "Gericht suchen"
+
+#. translators: %d: number of hidden dishes
+#: assets/js/editor.js:318
+#, js-format
+msgid "%d hidden"
+msgstr "%d aus"
+
+#: assets/js/editor.js:319
+msgid "hidden"
+msgstr "ausgeblendet"
+
+#: assets/js/editor.js:324
+msgid "Move category up"
+msgstr "Kategorie nach oben"
+
+#: assets/js/editor.js:325
+msgid "Move category down"
+msgstr "Kategorie nach unten"
+
+#: assets/js/editor.js:326
+#: assets/js/editor.js:631
+msgid "Edit category"
+msgstr "Kategorie bearbeiten"
+
+#: assets/js/editor.js:337
+msgid "Add dish"
+msgstr "Gericht hinzufügen"
+
+#. translators: %s: dish name
+#: assets/js/editor.js:350
+#, js-format
+msgid "Edit %s"
+msgstr "%s bearbeiten"
+
+#: assets/js/editor.js:357
+msgid "On the menu – tap to hide"
+msgstr "Auf der Karte – antippen zum Ausblenden"
+
+#: assets/js/editor.js:357
+msgid "Hidden – tap to show"
+msgstr "Ausgeblendet – antippen zum Einblenden"
+
+#. translators: %s: dish name
+#: assets/js/editor.js:361
+#, js-format
+msgid "%s on the menu"
+msgstr "%s auf der Karte"
+
+#. translators: 1: revision number, 2: date and time, 3: user name
+#: assets/js/editor.js:383
+#, js-format
+msgid "Revision %1$d, last changed %2$s by %3$s"
+msgstr "Fassung %1$d, zuletzt geändert %2$s von %3$s"
+
+#. translators: 1: revision number, 2: date and time
+#: assets/js/editor.js:384
+#, js-format
+msgid "Revision %1$d, last changed %2$s"
+msgstr "Fassung %1$d, zuletzt geändert %2$s"
+
+#: assets/js/editor.js:390
+msgid "History / restore an earlier revision"
+msgstr "Verlauf / frühere Fassung wiederherstellen"
+
+#: assets/js/editor.js:391
+msgid "Menu on the website"
+msgstr "Speisekarte auf der Website"
+
+#: assets/js/editor.js:392
+msgid "Settings (print format, texts)"
+msgstr "Einstellungen (Druckformat, Texte)"
+
+#: assets/js/editor.js:417
+#: assets/js/editor.js:696
+msgid "Close"
+msgstr "Schließen"
+
+#: assets/js/editor.js:442
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: assets/js/editor.js:467
+msgid "e.g. 12.90 or market price"
+msgstr "z. B. 12,90 oder Tagespreis"
+
+#: assets/js/editor.js:468
+msgid "e.g. 1,3,A"
+msgstr "z. B. 1,3,A"
+
+#: assets/js/editor.js:479
+msgid "No."
+msgstr "Nr."
+
+#. translators: %s: currency symbol
+#: assets/js/editor.js:480
+#, js-format
+msgid "Price (%s)"
+msgstr "Preis (%s)"
+
+#: assets/js/editor.js:480
+msgid "Price"
+msgstr "Preis"
+
+#: assets/js/editor.js:482
+msgid "Name"
+msgstr "Name"
+
+#: assets/js/editor.js:483
+msgid "Description"
+msgstr "Beschreibung"
+
+#: assets/js/editor.js:483
+msgid "Ingredients or translation, keep it short – shown in small print below the name."
+msgstr "Zutaten oder Übersetzung, kurz halten – erscheint klein unter dem Namen."
+
+#: assets/js/editor.js:484
+msgid "Labels"
+msgstr "Kennzeichnung"
+
+#: assets/js/editor.js:484
+msgid "Additives/allergens as codes (legend in the settings)."
+msgstr "Zusatzstoffe/Allergene als Kürzel (Legende in den Einstellungen)."
+
+#: assets/js/editor.js:485
+msgid "On the menu (off = hidden for now, e.g. sold out)"
+msgstr "Auf der Karte (aus = vorübergehend ausgeblendet, z. B. ausverkauft)"
+
+#: assets/js/editor.js:489
+msgid "Move"
+msgstr "Verschieben"
+
+#: assets/js/editor.js:494
+msgid "Move to another category"
+msgstr "In andere Kategorie verschieben"
+
+#. translators: 1: dish name, 2: category
+#: assets/js/editor.js:505
+#, js-format
+msgid "\"%1$s\" moved to %2$s."
+msgstr "„%1$s“ nach %2$s verschoben."
+
+#. translators: %s: category
+#: assets/js/editor.js:509
+#, js-format
+msgid "In \"%s\""
+msgstr "In „%s“"
+
+#. translators: %s: category
+#: assets/js/editor.js:509
+#, js-format
+msgid "to \"%s\""
+msgstr "nach „%s“"
+
+#: assets/js/editor.js:514
+msgid "Move up"
+msgstr "Nach oben"
+
+#: assets/js/editor.js:518
+msgid "Move down"
+msgstr "Nach unten"
+
+#. translators: %s: category
+#: assets/js/editor.js:535
+#, js-format
+msgid "New dish in %s"
+msgstr "Neues Gericht in %s"
+
+#: assets/js/editor.js:535
+msgid "Edit dish"
+msgstr "Gericht bearbeiten"
+
+#: assets/js/editor.js:542
+msgid "Delete dish?"
+msgstr "Gericht löschen?"
+
+#. translators: %s: dish name
+#: assets/js/editor.js:542
+#, js-format
+msgid "\"%s\" will be removed. You can undo this via the history."
+msgstr "„%s“ wird entfernt. Über den Verlauf lässt sich das rückgängig machen."
+
+#: assets/js/editor.js:542
+#: assets/js/editor.js:550
+#: assets/js/editor.js:646
+#: assets/js/editor.js:656
+msgid "Delete"
+msgstr "Löschen"
+
+#. translators: %s: example price
+#: assets/js/editor.js:567
+#, js-format
+msgid "Please enter the price like \"%s\" – or as text, e.g. \"market price\"."
+msgstr "Preis bitte wie „%s“ eingeben – oder als Text, z. B. „Tagespreis“."
+
+#: assets/js/editor.js:580
+#: assets/js/editor.js:684
+msgid "Apply"
+msgstr "Übernehmen"
+
+#: assets/js/editor.js:606
+msgid "e.g. Starters"
+msgstr "z. B. Vorspeisen"
+
+#: assets/js/editor.js:612
+msgid "automatic"
+msgstr "automatisch"
+
+#: assets/js/editor.js:613
+msgid "start in a new column"
+msgstr "in neuer Spalte beginnen"
+
+#: assets/js/editor.js:614
+msgid "start on a new page"
+msgstr "auf neuer Seite beginnen"
+
+#: assets/js/editor.js:624
+msgid "Title"
+msgstr "Titel"
+
+#: assets/js/editor.js:625
+msgid "Subtitle"
+msgstr "Untertitel"
+
+#: assets/js/editor.js:626
+msgid "Note below the category"
+msgstr "Hinweis unter der Kategorie"
+
+#: assets/js/editor.js:626
+msgid "e.g. \"Served with …\""
+msgstr "z. B. „Als Beilage servieren wir …“"
+
+#: assets/js/editor.js:627
+msgid "In the PDF"
+msgstr "Im PDF"
+
+#: assets/js/editor.js:628
+msgid "Show category"
+msgstr "Kategorie anzeigen"
+
+#: assets/js/editor.js:639
+msgid "Delete category?"
+msgstr "Kategorie löschen?"
+
+#. translators: 1: category, 2: number of dishes
+#: assets/js/editor.js:642
+#, js-format
+msgid "\"%1$s\" with %2$d dish will be removed. You can undo this via the history."
+msgid_plural "\"%1$s\" with %2$d dishes will be removed. You can undo this via the history."
+msgstr[0] "„%1$s“ mit %2$d Gericht wird entfernt. Über den Verlauf lässt sich das rückgängig machen."
+msgstr[1] "„%1$s“ mit %2$d Gerichten wird entfernt. Über den Verlauf lässt sich das rückgängig machen."
+
+#: assets/js/editor.js:694
+msgid "Loading …"
+msgstr "Wird geladen …"
+
+#: assets/js/editor.js:696
+msgid "History"
+msgstr "Verlauf"
+
+#: assets/js/editor.js:701
+msgid "No earlier revisions yet."
+msgstr "Noch keine früheren Fassungen."
+
+#: assets/js/editor.js:704
+msgid "Restoring loads the revision into the editor. It only becomes current again when you save."
+msgstr "Wiederherstellen lädt die Fassung in den Editor. Erst mit „Speichern“ wird sie wieder aktuell."
+
+#. translators: %d: revision number
+#: assets/js/editor.js:714
+#, js-format
+msgid "Revision %d"
+msgstr "Fassung %d"
+
+#. translators: %d: number of dishes
+#: assets/js/editor.js:716
+#, js-format
+msgid "%d dish"
+msgid_plural "%d dishes"
+msgstr[0] "%d Gericht"
+msgstr[1] "%d Gerichte"
+
+#. translators: %d: revision number
+#: assets/js/editor.js:729
+#, js-format
+msgid "Revision %d loaded – save to apply it."
+msgstr "Fassung %d geladen – zum Übernehmen speichern."
+
+#: assets/js/editor.js:732
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+#: blocks/menu/index.js:24
+msgid "Display"
+msgstr "Anzeige"
+
+#: blocks/menu/index.js:26
+msgid "Category navigation"
+msgstr "Kategorie-Navigation"
+
+#: blocks/menu/index.js:32
+msgid "Link to the PDF"
+msgstr "Link zum PDF"
+
+#: blocks/menu/block.json
+msgctxt "block title"
+msgid "Menu"
+msgstr "Speisekarte"
+
+#: blocks/menu/block.json
+msgctxt "block description"
+msgid "Shows the restaurant menu with category navigation and PDF link."
+msgstr "Zeigt die Speisekarte mit Kategorie-Navigation und PDF-Link."
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr "speisekarte"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "restaurant"
+msgstr "restaurant"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "dishes"
+msgstr "gerichte"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "speisekarte"
+msgstr "speisekarte"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "pdf"
+
+msgstr "pdf"
