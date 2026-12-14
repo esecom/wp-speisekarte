@@ -30,7 +30,18 @@ class Frontend {
 	 * Register the stylesheet; it is only loaded together with the menu.
 	 */
 	public static function register_assets(): void {
-		wp_register_style( 'esk-speisekarte', ESECOM_SPEISEKARTE_URL . 'assets/css/speisekarte.css', array(), ESECOM_SPEISEKARTE_VERSION );
+		wp_register_style( 'esk-speisekarte', ESECOM_SPEISEKARTE_URL . 'assets/css/speisekarte.css', array(), esecom_speisekarte_asset_version( 'assets/css/speisekarte.css' ) );
+
+		wp_register_script(
+			'esk-speisekarte',
+			ESECOM_SPEISEKARTE_URL . 'assets/js/speisekarte.js',
+			array(),
+			esecom_speisekarte_asset_version( 'assets/js/speisekarte.js' ),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
 
 		// Accent colour from the settings; :where() keeps it overridable by the theme.
 		$color = sanitize_hex_color( (string) Settings::get( 'farbe' ) );
@@ -86,6 +97,10 @@ class Frontend {
 		);
 
 		wp_enqueue_style( 'esk-speisekarte' );
+
+		if ( '1' === $atts['navigation'] ) {
+			wp_enqueue_script( 'esk-speisekarte' );
+		}
 
 		$data       = Repository::get();
 		$categories = Repository::visible_categories( $data );

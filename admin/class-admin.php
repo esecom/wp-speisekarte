@@ -136,8 +136,8 @@ class Admin {
 	 */
 	public static function assets( string $hook ): void {
 		if ( 'toplevel_page_' . self::SLUG === $hook ) {
-			wp_enqueue_style( 'esk-editor', ESECOM_SPEISEKARTE_URL . 'assets/css/editor.css', array(), ESECOM_SPEISEKARTE_VERSION );
-			wp_enqueue_script( 'esk-editor', ESECOM_SPEISEKARTE_URL . 'assets/js/editor.js', array( 'wp-api-fetch', 'wp-i18n' ), ESECOM_SPEISEKARTE_VERSION, true );
+			wp_enqueue_style( 'esk-editor', ESECOM_SPEISEKARTE_URL . 'assets/css/editor.css', array(), esecom_speisekarte_asset_version( 'assets/css/editor.css' ) );
+			wp_enqueue_script( 'esk-editor', ESECOM_SPEISEKARTE_URL . 'assets/js/editor.js', array( 'wp-api-fetch', 'wp-i18n' ), esecom_speisekarte_asset_version( 'assets/js/editor.js' ), true );
 			wp_set_script_translations( 'esk-editor', 'esecom-speisekarte', ESECOM_SPEISEKARTE_DIR . 'languages' );
 			wp_localize_script(
 				'esk-editor',
@@ -160,7 +160,7 @@ class Admin {
 
 		if ( str_ends_with( $hook, '_page_' . self::SLUG_SETTINGS ) ) {
 			wp_enqueue_media();
-			wp_enqueue_script( 'esk-settings', ESECOM_SPEISEKARTE_URL . 'assets/js/settings.js', array( 'media-editor' ), ESECOM_SPEISEKARTE_VERSION, true );
+			wp_enqueue_script( 'esk-settings', ESECOM_SPEISEKARTE_URL . 'assets/js/settings.js', array( 'media-editor' ), esecom_speisekarte_asset_version( 'assets/js/settings.js' ), true );
 		}
 	}
 

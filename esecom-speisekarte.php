@@ -28,6 +28,18 @@ define( 'ESECOM_SPEISEKARTE_FILE', __FILE__ );
 define( 'ESECOM_SPEISEKARTE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ESECOM_SPEISEKARTE_URL', plugin_dir_url( __FILE__ ) );
 
+/**
+ * Version for an asset URL: plugin version plus the file's modification time,
+ * so browsers load changed CSS/JS even without a new plugin version.
+ *
+ * @param string $file Path relative to the plugin folder, e.g. "assets/css/speisekarte.css".
+ */
+function esecom_speisekarte_asset_version( string $file ): string {
+	$mtime = file_exists( ESECOM_SPEISEKARTE_DIR . $file ) ? filemtime( ESECOM_SPEISEKARTE_DIR . $file ) : false;
+
+	return ESECOM_SPEISEKARTE_VERSION . ( $mtime ? '.' . $mtime : '' );
+}
+
 /** Capability to edit the menu (administrators, editors and the "Menu editor" role). */
 define( 'ESECOM_SPEISEKARTE_CAP', 'esecom_speisekarte_pflegen' );
 
