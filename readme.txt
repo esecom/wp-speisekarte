@@ -75,6 +75,14 @@ With "Automatic fit", the plugin uses the largest font size at which everything 
 
 Yes. Give them the role "Menu editor". They are taken to the menu editor after login and only see the menu and their profile.
 
+= The block already shows a PDF button – do I need the PDF shortcode? =
+
+Not on the same page. The block "Menu" ends with a link to the PDF (switch it off in the block settings if you do not want it). Use `[esecom_speisekarte_pdf]` for a link somewhere else, e.g. in the header, footer or on the start page.
+
+= The sticky category navigation hides headings below my theme's sticky header =
+
+Set the height of your header as CSS variable, e.g. `.esk { --esk-sticky-top: 80px; }`. The navigation then sticks below the header and jumps to a category leave enough room. All colours can be changed the same way (`--esk-accent`, `--esk-text`, `--esk-muted`, `--esk-line`, `--esk-nav-bg`); the accent colour from the settings is used by default.
+
 = Where are the PDFs stored? =
 
 In `wp-content/uploads/speisekarte/`. They are created again whenever the menu or the settings are saved.

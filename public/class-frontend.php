@@ -31,6 +31,12 @@ class Frontend {
 	 */
 	public static function register_assets(): void {
 		wp_register_style( 'esk-speisekarte', ESECOM_SPEISEKARTE_URL . 'assets/css/speisekarte.css', array(), ESECOM_SPEISEKARTE_VERSION );
+
+		// Accent colour from the settings; :where() keeps it overridable by the theme.
+		$color = sanitize_hex_color( (string) Settings::get( 'farbe' ) );
+		if ( $color ) {
+			wp_add_inline_style( 'esk-speisekarte', ':where(.esk, .esk-pdf) { --esk-accent: ' . $color . '; }' );
+		}
 	}
 
 	/**
@@ -166,6 +172,8 @@ class Frontend {
 		if ( '' === $status['url'] ) {
 			return '';
 		}
+
+		wp_enqueue_style( 'esk-speisekarte' );
 
 		return sprintf(
 			'<a class="esk-pdf" href="%s" target="_blank" rel="noopener">%s</a>',
