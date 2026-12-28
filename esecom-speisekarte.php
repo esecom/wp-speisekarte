@@ -65,15 +65,6 @@ if ( defined( 'WP_CLI' ) && WP_CLI ) {
 register_activation_hook( __FILE__, array( 'ESEcom\\Speisekarte\\Roles', 'activate' ) );
 register_deactivation_hook( __FILE__, array( 'ESEcom\\Speisekarte\\Roles', 'deactivate' ) );
 
-// Bundled translations (German) as long as translate.wordpress.org has none for this plugin.
-add_action(
-	'init',
-	static function () {
-		load_plugin_textdomain( 'esecom-speisekarte', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
-	},
-	0
-);
-
 add_action(
 	'plugins_loaded',
 	static function () {
