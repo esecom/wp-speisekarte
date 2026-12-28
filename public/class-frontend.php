@@ -78,7 +78,7 @@ class Frontend {
 			)
 		);
 
-		return '<div ' . get_block_wrapper_attributes() . '>' . $html . '</div>';
+		return wp_kses_post( '<div ' . get_block_wrapper_attributes() . '>' . $html . '</div>' );
 	}
 
 	/**
@@ -166,13 +166,13 @@ class Frontend {
 				<?php endif; ?>
 				<?php
 				if ( '1' === $atts['pdf'] ) {
-					echo self::shortcode_pdf(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in shortcode_pdf().
+					echo wp_kses_post( self::shortcode_pdf() );
 				}
 				?>
 			</footer>
 		</div>
 		<?php
-		return (string) ob_get_clean();
+		return wp_kses_post( (string) ob_get_clean() );
 	}
 
 	/**
@@ -190,10 +190,12 @@ class Frontend {
 
 		wp_enqueue_style( 'esk-speisekarte' );
 
-		return sprintf(
-			'<a class="esk-pdf" href="%s" target="_blank" rel="noopener">%s</a>',
-			esc_url( $status['url'] ),
-			esc_html( $atts['text'] )
+		return wp_kses_post(
+			sprintf(
+				'<a class="esk-pdf" href="%s" target="_blank" rel="noopener">%s</a>',
+				esc_url( $status['url'] ),
+				esc_html( $atts['text'] )
+			)
 		);
 	}
 
