@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       [ESeCom] Speisekarte
+ * Plugin Name:       [ESeCom] Speisekarte – Restaurant Menu with Print-Ready PDF
  * Plugin URI:        https://github.com/esecom/wp-speisekarte
  * Description:       Restaurant menu for WordPress: edit dishes on your phone, show the menu on your website and get a print-ready PDF (any final size, with bleed and crop marks) automatically.
  * Version:           1.0.0

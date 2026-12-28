@@ -16,7 +16,7 @@ msgstr ""
 
 #. Plugin Name of the plugin
 #: esecom-speisekarte.php
-msgid "[ESeCom] Speisekarte"
+msgid "[ESeCom] Speisekarte – Restaurant Menu with Print-Ready PDF"
 msgstr ""
 
 #. Plugin URI of the plugin

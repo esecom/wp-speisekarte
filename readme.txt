@@ -1,4 +1,4 @@
-=== [ESeCom] Speisekarte ===
+=== [ESeCom] Speisekarte – Restaurant Menu with Print-Ready PDF ===
 Contributors: esecom
 Tags: restaurant, menu, food menu, pdf, gastronomy
 Requires at least: 6.5
